@@ -1,6 +1,10 @@
-dateModified: 1794494434
+dateModified: 1795254950
 elementSources:
   CraftCms\Cms\Entry\Elements\Entry:
+    - disabled: true
+      key: 'section:d1b40666-8b39-4ce4-b084-1b6f782aea9e' # Home
+      page: Singles
+      type: native
     - defaultSort:
         - postDate
         - desc
@@ -15,18 +19,34 @@ elementSources:
         - expiryDate
         - link
       type: native
-    - defaultSort:
+    - condition:
+        class: CraftCms\Cms\Entry\Conditions\EntryCondition
+        conditionRules:
+          operator: and
+          rules:
+            - class: CraftCms\Cms\Entry\Conditions\SectionTypeConditionRule
+              operator: in
+              uid: 63411e39-aa94-43be-a2b7-c14660d96ee4
+              values:
+                - single
+            - class: CraftCms\Cms\Entry\Conditions\ViewableConditionRule
+              uid: 2f2bef73-916a-4fce-97ec-cd905ac82ac4
+              value: true
+        elementType: CraftCms\Cms\Entry\Elements\Entry
+        fieldContext: global
+        forQuery: false
+      defaultSort:
         - title
         - asc
       defaultViewMode: table
-      disabled: false
-      key: singles
+      key: 'custom:72491515-3787-427a-9e23-4b2fd2359321'
+      label: Singles
       page: Entries
       tableAttributes:
         - status
         - section
         - link
-      type: native
+      type: custom
     - heading: Channels
       key: 'heading:c80c9ee7-862c-41ab-9612-ee033975ae88'
       page: Entries
@@ -72,7 +92,7 @@ system:
   edition: solo
   name: $APP_NAME
   retryDuration: null
-  schemaVersion: 6.0.0.36
+  schemaVersion: 6.0.0.42
   timeZone: $TZ
 users:
   allowPublicRegistration: false

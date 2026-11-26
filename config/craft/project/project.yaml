@@ -1,4 +1,4 @@
-dateModified: 1795254950
+dateModified: 1795693634
 elementSources:
   CraftCms\Cms\Entry\Elements\Entry:
     - disabled: true
@@ -92,7 +92,7 @@ system:
   edition: solo
   name: $APP_NAME
   retryDuration: null
-  schemaVersion: 6.0.0.42
+  schemaVersion: 6.0.0.44
   timeZone: $TZ
 users:
   allowPublicRegistration: false

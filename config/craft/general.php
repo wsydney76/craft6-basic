@@ -3,33 +3,47 @@
  * General Configuration
  *
  * All of your system's general configuration settings go in here. You can see a
- * list of the available settings in vendor/craftcms/cms/src/config/GeneralConfig.php.
+ * list of the available settings in vendor/craftcms/cms/src/Config/GeneralConfig.php.
  *
  * @see \CraftCms\Cms\Config\GeneralConfig
  * @link https://craftcms.com/docs/5.x/reference/config/general.html
  */
 
+use CraftCms\Cms\Config\AssetsConfig;
 use CraftCms\Cms\Config\GeneralConfig;
+use CraftCms\Cms\Config\ImagesConfig;
+use CraftCms\Cms\Config\QueueConfig;
+use CraftCms\Cms\Config\RoutingConfig;
+use CraftCms\Cms\Config\SecurityConfig;
+use CraftCms\Cms\Config\SlugsConfig;
+use CraftCms\Cms\Config\TemplatesConfig;
 
 return GeneralConfig::create()
-    // === Default settings from craftcms/craft ===
 
-    // Set the default week start day for date pickers (0 = Sunday, 1 = Monday, etc.)
     ->defaultWeekStartDay(1)
-    // Preload Single entries as Twig variables
+
     ->preloadSingles()
-    // Prevent user enumeration attacks
-    ->preventUserEnumeration()
-    // Prevent the front-end Login page
-    ->loginPath(false)
-    // Set the @webroot alias so the clear-caches command knows where to find CP resources
+
+    ->security(SecurityConfig::create()->preventUserEnumeration())
+
+    ->routing(RoutingConfig::create()->cpTrigger('admin')->loginPath(null))
+
     ->aliases([
         '@webroot' => public_path(),
     ])
 
-    // === Custom settings ===
+    ->templates(
+        TemplatesConfig::create()
+            ->enableCaching(env('ENABLE_TEMPLATE_CACHING', false))
+            ->privateTrigger(''),
+    )
 
-    ->revAssetUrls()
-    ->convertFilenamesToAscii()
-    ->limitAutoSlugsToAscii()
-    ->optimizeImageFilesize(false);
+    ->assets(
+        AssetsConfig::create()->revUrls()->convertFilenamesToAscii()->trashDisk('trashed-assets'),
+    )
+
+    ->images(ImagesConfig::create()->optimizeFilesize(false))
+
+    ->slugs(SlugsConfig::create()->limitAutoToAscii())
+
+    ->queue(QueueConfig::create()->runAutomatically(env('RUN_QUEUE_AUTOMATICALLY', true)));

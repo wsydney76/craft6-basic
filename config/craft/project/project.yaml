@@ -1,4 +1,4 @@
-dateModified: 1795693634
+dateModified: 1796050659
 elementSources:
   CraftCms\Cms\Entry\Elements\Entry:
     - disabled: true
@@ -84,6 +84,7 @@ mcp:
 meta:
   __names__:
     507190df-3802-44b1-a9df-c56a042d3c6d: 'Simple Page' # Simple Page
+    ab485b88-7fe1-4fc9-bc64-5b8da88d8dcc: 'Public Schema' # Public Schema
     d0261b43-45c5-4ee4-96dd-b74042705196: Default # Default
     d1b40666-8b39-4ce4-b084-1b6f782aea9e: Home # Home
     dd84d747-4f3d-4c6c-bb91-014e050ed11e: Default # Default
@@ -92,7 +93,7 @@ system:
   edition: solo
   name: $APP_NAME
   retryDuration: null
-  schemaVersion: 6.0.0.44
+  schemaVersion: 6.0.0.45
   timeZone: $TZ
 users:
   allowPublicRegistration: false

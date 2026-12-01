@@ -26,7 +26,7 @@ return GeneralConfig::create()
 
     ->security(SecurityConfig::create()->preventUserEnumeration())
 
-    ->routing(RoutingConfig::create()->cpTrigger('admin')->loginPath(null))
+    ->routing(RoutingConfig::create()->cpTrigger('admin')->loginPath(false))
 
     ->aliases([
         '@webroot' => public_path(),

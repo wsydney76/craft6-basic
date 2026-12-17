@@ -1,4 +1,4 @@
-dateModified: 1796050659
+dateModified: 1797500848
 elementSources:
   CraftCms\Cms\Entry\Elements\Entry:
     - disabled: true
@@ -90,10 +90,12 @@ meta:
     dd84d747-4f3d-4c6c-bb91-014e050ed11e: Default # Default
     fa25ff96-88dd-4065-a4c8-c2f710b17247: Images # Images
 system:
+  configMigrations:
+    - 2026_12_08_000000_grant_access_mcp_and_access_graphql_permissions
   edition: solo
+  migrationsHash: 7d389f75e9b91fb276a4e87cc7cfa1a2bcaf8fd0
   name: $APP_NAME
   retryDuration: null
-  schemaVersion: 6.0.0.45
   timeZone: $TZ
 users:
   allowPublicRegistration: false

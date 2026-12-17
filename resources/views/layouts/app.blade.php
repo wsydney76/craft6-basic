@@ -66,5 +66,7 @@
         </footer>
 
         @fluxScripts
+        {{-- Livewire is not initialized implicitly on error pages --}}
+        @livewireScripts
     </body>
 </html>

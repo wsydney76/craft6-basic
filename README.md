@@ -35,7 +35,7 @@ Updated `.ddev/config.yaml`, `vite.config.js` and `resources/js/app.js` accordin
 
 ### Content Model
 
-Added  `Home` single sections with a `Simple Page` entry type (title only).
+No sections or entry types are configured by default.
 
 ### Assets
 
@@ -48,7 +48,6 @@ For simplicity, templates use Flux components. Adjust or replace to match your d
 Added templates:
 
 * `layouts/app.blade.php` layout template with minimal markup and dark mode support.
-* `_entries/home/show.blade.php` template for the home page with minimal markup.
 
 Added Blade components:
 

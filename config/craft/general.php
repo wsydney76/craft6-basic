@@ -11,6 +11,7 @@
 
 use CraftCms\Cms\Config\AssetsConfig;
 use CraftCms\Cms\Config\GeneralConfig;
+use CraftCms\Cms\Config\GqlConfig;
 use CraftCms\Cms\Config\ImagesConfig;
 use CraftCms\Cms\Config\QueueConfig;
 use CraftCms\Cms\Config\RoutingConfig;
@@ -31,6 +32,8 @@ return GeneralConfig::create()
     ->aliases([
         '@webroot' => public_path(),
     ])
+
+    ->gql(GqlConfig::create()->enabled(false))
 
     ->templates(
         TemplatesConfig::create()

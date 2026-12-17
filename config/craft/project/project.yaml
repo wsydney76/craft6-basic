@@ -1,69 +1,4 @@
-dateModified: 1797522887
-elementSources:
-  CraftCms\Cms\Entry\Elements\Entry:
-    - disabled: true
-      key: 'section:d1b40666-8b39-4ce4-b084-1b6f782aea9e' # Home
-      page: Singles
-      type: native
-    - defaultSort:
-        - postDate
-        - desc
-      defaultViewMode: table
-      disabled: false
-      key: '*'
-      page: Entries
-      tableAttributes:
-        - status
-        - section
-        - postDate
-        - expiryDate
-        - link
-      type: native
-    - condition:
-        class: CraftCms\Cms\Entry\Conditions\EntryCondition
-        conditionRules:
-          operator: and
-          rules:
-            - class: CraftCms\Cms\Entry\Conditions\SectionTypeConditionRule
-              operator: in
-              uid: 63411e39-aa94-43be-a2b7-c14660d96ee4
-              values:
-                - single
-            - class: CraftCms\Cms\Entry\Conditions\ViewableConditionRule
-              uid: 2f2bef73-916a-4fce-97ec-cd905ac82ac4
-              value: true
-        elementType: CraftCms\Cms\Entry\Elements\Entry
-        fieldContext: global
-        forQuery: false
-      defaultSort:
-        - title
-        - asc
-      defaultViewMode: table
-      key: 'custom:72491515-3787-427a-9e23-4b2fd2359321'
-      label: Singles
-      page: Entries
-      tableAttributes:
-        - status
-        - section
-        - link
-      type: custom
-    - heading: Channels
-      key: 'heading:c80c9ee7-862c-41ab-9612-ee033975ae88'
-      page: Entries
-      type: heading
-    - defaultSort:
-        - postDate
-        - desc
-      defaultViewMode: table
-      disabled: false
-      key: 'section:90a86bc2-6e67-4370-889e-314a3736fc2d'
-      page: Entries
-      tableAttributes:
-        - status
-        - 'fieldInstance:822a7287-3023-4a8a-8731-3ca6867d2f49'
-        - postDate
-        - link
-      type: native
+dateModified: 1797531477
 mcp:
   publicAllowDrafts: false
   publicAllowInactive: false
@@ -83,10 +18,8 @@ mcp:
     - images
 meta:
   __names__:
-    507190df-3802-44b1-a9df-c56a042d3c6d: 'Simple Page' # Simple Page
     ab485b88-7fe1-4fc9-bc64-5b8da88d8dcc: 'Public Schema' # Public Schema
     d0261b43-45c5-4ee4-96dd-b74042705196: Default # Default
-    d1b40666-8b39-4ce4-b084-1b6f782aea9e: Home # Home
     dd84d747-4f3d-4c6c-bb91-014e050ed11e: Default # Default
     fa25ff96-88dd-4065-a4c8-c2f710b17247: Images # Images
 system:

@@ -424,12 +424,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/craftcms/cms.git",
-                "reference": "9e3184eef0312a22d4f45838aaf8e79df425d40f"
+                "reference": "0fb1ff8d516f4a9d5c8160d0749b8c42cda4b705"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/cms/zipball/9e3184eef0312a22d4f45838aaf8e79df425d40f",
-                "reference": "9e3184eef0312a22d4f45838aaf8e79df425d40f",
+                "url": "https://api.github.com/repos/craftcms/cms/zipball/0fb1ff8d516f4a9d5c8160d0749b8c42cda4b705",
+                "reference": "0fb1ff8d516f4a9d5c8160d0749b8c42cda4b705",
                 "shasum": ""
             },
             "require": {
@@ -483,7 +483,7 @@
                 "twig/twig": "~3.31.1",
                 "voku/portable-ascii": "^2.0",
                 "web-auth/webauthn-lib": "~5.3.18",
-                "webonyx/graphql-php": "~15.53.0",
+                "webonyx/graphql-php": "~15.54.6",
                 "yiisoft/arrays": "^3.2",
                 "yiisoft/html": "^4.1",
                 "yiisoft/translator": "^3.2",
@@ -581,7 +581,9 @@
                         "ImageTransforms": "CraftCms\\Cms\\Support\\Facades\\ImageTransforms",
                         "ResponseHeaders": "CraftCms\\Cms\\Support\\Facades\\ResponseHeaders",
                         "UserPermissions": "CraftCms\\Cms\\Support\\Facades\\UserPermissions",
-                        "ElementExporters": "CraftCms\\Cms\\Support\\Facades\\ElementExporters"
+                        "CacheInvalidator": "CraftCms\\Cms\\Support\\Facades\\CacheInvalidator",
+                        "ElementExporters": "CraftCms\\Cms\\Support\\Facades\\ElementExporters",
+                        "CacheDependencyCollector": "CraftCms\\Cms\\Support\\Facades\\CacheDependencyCollector"
                     },
                     "providers": [
                         "CraftCms\\Cms\\Providers\\CraftServiceProvider"
@@ -621,8 +623,8 @@
                 "rss": "https://github.com/craftcms/cms/releases.atom",
                 "source": "https://github.com/craftcms/cms"
             },
-            "time": "2026-12-17T08:35:07+00:00",
-            "published-time": "2026-12-17T08:35:17+00:00"
+            "time": "2026-12-17T15:08:59+00:00",
+            "published-time": "2026-12-17T15:09:13+00:00"
         },
         {
             "name": "craftcms/cms-assets",
@@ -630,12 +632,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/craftcms/cms-assets.git",
-                "reference": "5621aa324261f5b97dfc56d890de17f02cb564e8"
+                "reference": "4383cc46364e6acd27b39d3f13644f2740c93722"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/cms-assets/zipball/5621aa324261f5b97dfc56d890de17f02cb564e8",
-                "reference": "5621aa324261f5b97dfc56d890de17f02cb564e8",
+                "url": "https://api.github.com/repos/craftcms/cms-assets/zipball/4383cc46364e6acd27b39d3f13644f2740c93722",
+                "reference": "4383cc46364e6acd27b39d3f13644f2740c93722",
                 "shasum": ""
             },
             "default-branch": true,
@@ -648,8 +650,8 @@
             "support": {
                 "source": "https://github.com/craftcms/cms-assets/tree/6.x"
             },
-            "time": "2026-12-16T19:48:57+00:00",
-            "published-time": "2026-12-16T19:49:05+00:00"
+            "time": "2026-12-17T13:50:05+00:00",
+            "published-time": "2026-12-17T13:50:13+00:00"
         },
         {
             "name": "craftcms/laravel-aliases",
@@ -3317,16 +3319,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.13",
+            "version": "2.10.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99"
+                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3c3d4c57b257654f0d582cc06585717b8bd1dd99",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
+                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
                 "shasum": ""
             },
             "require": {
@@ -3416,8 +3418,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-16T03:04:03+00:00",
-            "published-time": "2026-12-16T03:08:07+00:00"
+            "time": "2026-12-17T13:36:52+00:00",
+            "published-time": "2026-12-17T13:42:52+00:00"
         },
         {
             "name": "league/config",
@@ -11611,16 +11613,16 @@
         },
         {
             "name": "webonyx/graphql-php",
-            "version": "v15.53.3",
+            "version": "v15.54.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webonyx/graphql-php.git",
-                "reference": "c45a1f1566d7c1dc43647cd858f543e0d3aab273"
+                "reference": "870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/c45a1f1566d7c1dc43647cd858f543e0d3aab273",
-                "reference": "c45a1f1566d7c1dc43647cd858f543e0d3aab273",
+                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b",
+                "reference": "870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b",
                 "shasum": ""
             },
             "require": {
@@ -11673,7 +11675,7 @@
             ],
             "support": {
                 "issues": "https://github.com/webonyx/graphql-php/issues",
-                "source": "https://github.com/webonyx/graphql-php/tree/v15.53.3"
+                "source": "https://github.com/webonyx/graphql-php/tree/v15.54.6"
             },
             "funding": [
                 {
@@ -11685,8 +11687,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-12-17T08:44:29+00:00",
-            "published-time": "2026-12-17T08:44:36+00:00"
+            "time": "2026-12-17T13:33:59+00:00",
+            "published-time": "2026-12-17T13:34:08+00:00"
         },
         {
             "name": "yiisoft/aliases",

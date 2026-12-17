@@ -2,7 +2,7 @@ baseUrl: $APP_URL
 enabled: true
 handle: default
 hasUrls: true
-language: $APP_LOCALE
+language: en-US
 name: Default
 primary: true
 siteGroup: dd84d747-4f3d-4c6c-bb91-014e050ed11e # Default
